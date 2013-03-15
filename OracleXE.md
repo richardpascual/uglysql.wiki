@@ -1,0 +1,5 @@
+Oracle Corporation has a version of their popular database engine, Oracle 11g Release 2 in freeware form. The license for the use of this product at this time is for educational or developer use only. It comes with most of the functionality of their paid product, Enterprise Edition AND it can be installed on something as simple as a personal laptop or workstation running Windows.
+
+A search on the Internet for "oracle xe download" will point you to the most current location of this Oracle product.
+
+Once you have the database software installed, select any one of your favorite SQL IDE applications: Quest Software's TOAD (there is a freeware version of this), Oracle's SQL Developer (also free), or if you're really geeky, you can install Oracle Instant Client with SQL Plus (which is actually very helpful for diagnostic and quick-query capability, but not so much convenient for everyday SQL development efforts).
