@@ -1,4 +1,3 @@
-# Getting Started
 Most of the examples specific to the **Oracle** RDBMS can be tried out for free through downloading the 11g Express edition (freeware):
 
 
