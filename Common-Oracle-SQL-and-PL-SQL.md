@@ -3,7 +3,7 @@
 ##Using Regular Expressions to Parse Delimited Strings (Oracle)
 I posted another Gist at [parsing delimited strings](https://gist.github.com/richardpascual/1e67f5886094e3120a49) to detail the problem.  The original formula looks like:
 
-   regexp_substr (str, '[^,]+', 1, rownum)
+     regexp_substr (str, '[^,]+', 1, rownum)
 
 In some cases we may want to input more than one string at at time.  How could that be done?
 
