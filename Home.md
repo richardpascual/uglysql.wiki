@@ -1,17 +1,16 @@
-**Welcome to the `uglysql` wiki!**
+# Welcome to the `uglysql` Wiki!
 
-
-***
 
 ## Announcements
-Notable comments from the project owner.
+Notable comments from the project owner:
 
+1. 2014/05/22 - Reactivating project with newly collected and created SQL code samples.
 
-***
+## Featured Additions
 
-## Featured
-A list of some of our newly added examples and SQL code samples.
+1. **lessons-learned-0514.sql**:  Part of a monthly series of notable SQL queries.
 
+ 
 
 
  
