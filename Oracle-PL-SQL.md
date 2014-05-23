@@ -1,5 +1,3 @@
-#SQL Built-In Functions
-
 ##Using Regular Expressions to Parse Delimited Strings (Oracle)
 I posted another Gist at [parsing delimited strings](https://gist.github.com/richardpascual/1e67f5886094e3120a49) to detail the problem.  The original formula looks like:
 
