@@ -28,7 +28,7 @@
 
 
 
-## Initial Data Output (to DBMS_OUTPUT)
+### Initial Data Output (to DBMS_OUTPUT)
 
     7369 | SMITH | 1000
     7499 | ALLEN | 1000
