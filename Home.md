@@ -8,7 +8,8 @@ Notable comments from the project owner:
 
 ## Featured Additions
 
-1. **lessons-learned-0514.sql**:  Part of a monthly series of notable SQL queries.
+1. **oracle-apex-refcursor.sql**: A mini guide based on a response I posted to a Stack Overflow question.  
+1. **lessons-learned-0514.sql**:  Part of a monthly (or whenever) series of notable SQL queries.
 1. **star-emps-table.sql**:  Added a variant on the traditional EMP table.  Contains DML for sample data.
  
 
