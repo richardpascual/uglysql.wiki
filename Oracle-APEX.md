@@ -1,4 +1,18 @@
 ## Oracle APEX (Application Express)
+
+### Performance Issues with Developing on Release 4.25 ###
+
+> **Report**:  This is related to the speed of serving out pages while developing using the Application Development UI.
+> **Question**:  Does performance and response times increase using the new "listener" component in place of running all operations off the Apex database instance itself?  Should the listener be installed on a separate host?
+
+**Comments**:  I have been accustomed to slow load times for applications created on APEX, but I am not sure which is the best choice at this point:
+   
+   1. Take development efforts offline to put all efforts on setting up a new host and install/configure the new listener?
+   2. Continue on with development with the slower load times as I navigate to each page in the development process.
+
+Option (1) would put projects at risk, but if things ran faster for all involved, perhaps we could catch up on lost development time once the listener is online.  Does anyone understand the architecture of Apex well enough to speak to the kind of risk assessment involved?  
+ 
+
 ### Adapting PL/SQL Stored Procedures to APEX with `REF CURSOR`s
 
 > **The Original Code Check-In**: [../uglysql/oracle-apex-refcursors.sql][1]<br>
