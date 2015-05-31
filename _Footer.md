@@ -1,0 +1,1 @@
+This is an actual page from my uglysql blog, served at:  uglysql.com with thanks to the Google Corp and their Blogger hosting platform.  This page is served when a url request from this site does not return a resource.
